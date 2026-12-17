@@ -3,6 +3,7 @@
     "name": "fieldlog",
     "slug": "fieldlog",
     "version": "1.0.0",
+    "scheme": "fieldlog",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -20,6 +21,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite"
+    ]
   }
 }
